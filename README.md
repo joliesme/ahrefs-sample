@@ -12,6 +12,3 @@ It covers:
 
 The product concept, launch plan and targets are my own proposals. This is an independent work sample and is not affiliated with Ahrefs.
 
-## View it
-
-Open `index.html` in a browser, or turn on GitHub Pages for this repository (Settings, then Pages, then deploy from the `main` branch root).
